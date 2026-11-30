@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "candidate-interview",
+  "title": "Candidate Interview",
+  "description": "Structured interview notes for candidate evaluation.",
+  "capabilities": ["localSave", "exportJson", "importResponse", "dbBackup"],
+  "fields": [
+    { "element": "section", "id": "candidate", "label": "Candidate", "description": "Basic candidate information" },
+    { "element": "short_text", "id": "candidate_name", "label": "Candidate name", "required": true, "placeholder": "Full name" },
+    { "element": "email", "id": "candidate_email", "label": "Email", "placeholder": "name@example.com" },
+    { "element": "phone", "id": "candidate_phone", "label": "Phone" },
+    { "element": "url", "id": "portfolio", "label": "Portfolio / LinkedIn URL", "placeholder": "https://..." },
+    { "element": "dropdown", "id": "role", "label": "Role applied for", "required": true, "options": ["Frontend", "Backend", "Fullstack", "DevOps", "Designer", "Product", "Other"] },
+    { "element": "number", "id": "years_experience", "label": "Years of experience", "min": 0, "max": 50, "step": 1 },
+    { "element": "date", "id": "interview_date", "label": "Interview date" },
+    { "element": "time", "id": "interview_time", "label": "Interview time" },
+
+    { "element": "section", "id": "evaluation", "label": "Evaluation" },
+    { "element": "rating", "id": "communication", "label": "Communication", "min": 1, "max": 5, "required": true },
+    { "element": "rating", "id": "technical", "label": "Technical skills", "min": 1, "max": 5 },
+    { "element": "scale", "id": "culture_fit", "label": "Culture fit", "min": 1, "max": 10, "minLabel": "Poor fit", "maxLabel": "Excellent fit" },
+    { "element": "radio", "id": "recommendation", "label": "Recommendation", "options": ["Strong hire", "Hire", "No hire", "Strong no hire"], "required": true },
+    { "element": "checkboxes", "id": "strengths", "label": "Strengths", "options": ["Problem solving", "Communication", "Technical depth", "Leadership", "Collaboration", "Ownership"] },
+    { "element": "boolean", "id": "follow_up", "label": "Needs follow-up interview?", "trueLabel": "Yes", "falseLabel": "No" },
+
+    { "element": "section", "id": "notes_files", "label": "Notes & Files" },
+    { "element": "long_text", "id": "notes", "label": "Interview notes", "rows": 6, "placeholder": "Key observations, examples, concerns..." },
+    { "element": "file", "id": "attachments", "label": "Attachments", "helpText": "Resume, take-home, or notes. Stored locally in your browser DB/export.", "accept": [".pdf", ".doc", ".docx", ".txt", ".png", ".jpg", ".jpeg"], "multiple": true, "maxSizeMB": 5 }
+  ]
+}

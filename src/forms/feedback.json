@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "quick-feedback",
+  "title": "Quick Interview Feedback",
+  "description": "Lightweight post-interview feedback form.",
+  "capabilities": ["localSave", "exportJson", "importResponse", "dbBackup"],
+  "fields": [
+    { "element": "short_text", "id": "subject", "label": "Subject / Candidate", "required": true },
+    { "element": "dropdown", "id": "outcome", "label": "Outcome", "options": ["Proceed", "Hold", "Reject"], "required": true },
+    { "element": "rating", "id": "overall", "label": "Overall rating", "min": 1, "max": 5 },
+    { "element": "long_text", "id": "summary", "label": "Summary", "rows": 5 },
+    { "element": "boolean", "id": "confidential", "label": "Confidential notes", "trueLabel": "Yes", "falseLabel": "No" }
+  ]
+}

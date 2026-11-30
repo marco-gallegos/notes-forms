@@ -73,8 +73,8 @@ Contains all response records. Import prompts:
 
 ## TODO for me
 
-- [ ] Enable GitHub Pages for this **private** repo: Settings -> Pages -> Source: **GitHub Actions** (already configured in `.github/workflows/deploy-pages.yml`).
-- [ ] After first deploy, test public site URL: `https://marco-gallegos.github.io/notes-forms/`.
+- [x] GitHub Pages is enabled via GitHub Actions (`.github/workflows/deploy-pages.yml`).
+- [x] Public site URL: `https://marco-gallegos.github.io/notes-forms/`.
 - [ ] Add/edit embedded interview forms in `src/forms/*.json` and register in `src/forms/index.ts`.
 - [ ] Add conditional logic / `visibleIf` support when needed for interviews.
 - [ ] Consider optional API form source (`ApiFormSource`) implementing `FormSource`.
